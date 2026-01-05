@@ -1,0 +1,22 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fmodern\fcharset0 Courier;}
+{\colortbl;\red255\green255\blue255;\red220\green220\blue220;\red30\green31\blue33;}
+{\*\expandedcolortbl;;\cssrgb\c89020\c89020\c89020;\cssrgb\c15686\c16471\c17255;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww12720\viewh7800\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 DATASET REVIEW SUMMARY\
+\
+WARNINGS\
+\'95 High class imbalance detected; accuracy may be misleading.\
+\
+INTERPRETATIONS\
+\'95 Linear and non-linear models perform similarly, suggesting largely linear class separability.\
+\
+SUGGESTIONS\
+\'95 Prefer a linear model due to comparable performance, higher interpretability, and lower risk of overfitting.\
+\
+RISKS\
+\'95 The model is frequently overconfident when predicting the '<=50K' income class.}
